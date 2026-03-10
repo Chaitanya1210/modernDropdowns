@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dropdown Attribute Example</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:40px;
+    background:#eef2f5;
+}
+
+.container{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.field{
+    margin-bottom:22px;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+select{
+    width:100%;
+    padding:8px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Multiple Dropdown Form</h2>
+
+<div class="field">
+<label for="country">Country</label>
+<select id="country"
+        name="country"
+        label="Country Dropdown"
+        text="Select Country Field"
+        title="Country Selection Menu">
+<option text="United States Option" value="country_us_unique" title="United States of America">United States</option>
+<option text="India Option" value="country_india_unique" title="Republic of India">India</option>
+<option text="Japan Option" value="country_japan_unique" title="Nation of Japan">Japan</option>
+<option text="Germany Option" value="country_germany_unique" title="Germany Federal Country">Germany</option>
+</select>
+</div>
+
+<div class="field">
+<label for="language">Programming Language</label>
+<select id="language"
+        name="language"
+        label="Programming Language Dropdown"
+        text="Select Programming Language"
+        title="Programming Language Menu">
+<option text="Python Language Option" value="lang_python_unique" title="Python Programming Language">Python</option>
+<option text="Java Language Option" value="lang_java_unique" title="Java Programming Language">Java</option>
+<option text="JavaScript Language Option" value="lang_js_unique" title="JavaScript Programming Language">JavaScript</option>
+<option text="Cpp Language Option" value="lang_cpp_unique" title="C Plus Plus Programming">C++</option>
+</select>
+</div>
+
+<div class="field">
+<label for="vehicle">Vehicle Type</label>
+<select id="vehicle"
+        name="vehicle"
+        label="Vehicle Dropdown"
+        text="Select Vehicle Type"
+        title="Vehicle Selection Menu">
+<option text="Sedan Vehicle Option" value="vehicle_sedan_unique" title="Sedan Style Car">Sedan</option>
+<option text="SportsBike Vehicle Option" value="vehicle_sportsbike_unique" title="High Speed Sports Bike">Sports Bike</option>
+<option text="ElectricScooter Vehicle Option" value="vehicle_escooter_unique" title="Electric Scooter Transport">Electric Scooter</option>
+<option text="PickupTruck Vehicle Option" value="vehicle_pickup_unique" title="Pickup Truck Utility Vehicle">Pickup Truck</option>
+</select>
+</div>
+
+<div class="field">
+<label for="fruit">Fruit Choice</label>
+<select id="fruit"
+        name="fruit"
+        label="Fruit Dropdown"
+        text="Select Fruit Option"
+        title="Fruit Selection Menu">
+<option text="Apple Fruit Option" value="fruit_apple_unique" title="Red Apple Fruit">Apple</option>
+<option text="Banana Fruit Option" value="fruit_banana_unique" title="Yellow Banana Fruit">Banana</option>
+<option text="Mango Fruit Option" value="fruit_mango_unique" title="Sweet Mango Fruit">Mango</option>
+<option text="Orange Fruit Option" value="fruit_orange_unique" title="Citrus Orange Fruit">Orange</option>
+</select>
+</div>
+
+</div>
+
+</body>
+</html>
